@@ -12,6 +12,7 @@
 /.vscode
 /.zed
 /auth.json
+/composer.lock
 /node_modules
 /public/build
 /public/hot
@@ -20,6 +21,8 @@
 /public/js/filament
 /public/fonts/filament
 /public/js/awcodes
+/public/js/saade
+/storage/app/celios
 /storage/*.key
 /storage/pail
 /vendor

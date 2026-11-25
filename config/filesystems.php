@@ -46,6 +46,14 @@ return [
             'report' => false,
         ],
 
+        'submissions' => [
+            'driver' => 'local',
+            'root' => storage_path('app/private/submissions'),
+            'serve' => false,
+            'throw' => false,
+            'report' => false,
+        ],
+
         'public' => [
             'driver' => 'local',
             'root' => storage_path('app/public'),

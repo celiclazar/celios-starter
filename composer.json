@@ -20,37 +20,31 @@
             "type": "vcs",
             "url": "https://github.com/celiclazar/celios-crm.git",
             "no-api": true
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/celiclazar/celios-appointments.git",
+            "no-api": true
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/celiclazar/celios-visual-builder.git",
+            "no-api": true
         }
     ],
     "require": {
         "php": "^8.5",
+        "celios/appointments": "^1.0",
         "celios/core": "^1.0",
-        "celios/payment": "^1.0",
         "celios/crm": "^1.0",
+        "celios/payment": "^1.0",
         "filament/filament": "^5.4",
         "laravel/framework": "^13.0",
         "laravel/tinker": "^3.0",
-        "spatie/laravel-activitylog": "^4.12"
+        "spatie/laravel-activitylog": "^5.0"
     },
-    "conflict": {
-        "symfony/symfony": ">=8.0",
-        "symfony/var-dumper": ">=8.0",
-        "symfony/console": ">=8.0",
-        "symfony/http-kernel": ">=8.0",
-        "symfony/routing": ">=8.0",
-        "symfony/error-handler": ">=8.0",
-        "symfony/event-dispatcher": ">=8.0",
-        "symfony/finder": ">=8.0",
-        "symfony/html-sanitizer": ">=8.0",
-        "symfony/mailer": ">=8.0",
-        "symfony/mime": ">=8.0",
-        "symfony/process": ">=8.0",
-        "symfony/string": ">=8.0",
-        "symfony/translation": ">=8.0",
-        "symfony/uid": ">=8.0",
-        "symfony/clock": ">=8.0",
-        "symfony/css-selector": ">=8.0",
-        "symfony/http-foundation": ">=8.0"
+    "suggest": {
+        "celios/visual-builder": "Optional self-contained Vue 3 + Inertia visual drag-and-drop page builder (^1.0)."
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",
@@ -103,9 +97,6 @@
         }
     },
     "config": {
-        "platform": {
-            "php": "8.5.4"
-        },
         "optimize-autoloader": true,
         "preferred-install": "dist",
         "sort-packages": true,
@@ -114,6 +105,6 @@
             "php-http/discovery": true
         }
     },
-    "minimum-stability": "dev",
+    "minimum-stability": "stable",
     "prefer-stable": true
 }

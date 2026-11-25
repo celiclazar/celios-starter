@@ -4,9 +4,9 @@ Application skeleton for creating client projects using Celios CMS.
 
 ## Requirements
 
-- PHP 8.3 or higher
+- PHP 8.5 or higher
 - Composer
-- Node.js and NPM
+- Node.js 20+ and NPM
 - MySQL, PostgreSQL, or SQLite database
 
 ## Setup Instructions

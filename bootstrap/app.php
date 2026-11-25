@@ -1,7 +1,10 @@
 <?php
 
 use Celios\Core\Http\Middleware\AdminAccess;
+use Celios\Core\Http\Middleware\ApiLocalizationMiddleware;
 use Celios\Core\Http\Middleware\EnsureModuleEnabled;
+use Celios\Core\Http\Middleware\LocalizationMiddleware;
+use Celios\Core\Http\Middleware\SecurityHeadersMiddleware;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
@@ -16,11 +19,26 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
+        $middleware->web(append: [
+            LocalizationMiddleware::class,
+            SecurityHeadersMiddleware::class,
+        ]);
+
+        $middleware->api(append: [
+            ApiLocalizationMiddleware::class,
+            SecurityHeadersMiddleware::class,
+        ]);
+
         $middleware->alias([
             'admin.access' => AdminAccess::class,
             'role' => RoleMiddleware::class,
             'permission' => PermissionMiddleware::class,
             'module' => EnsureModuleEnabled::class,
+        ]);
+
+        $middleware->validateCsrfTokens(except: [
+            'payments/webhook/*',
+            'newsletter/unsubscribe-rfc/*',
         ]);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
