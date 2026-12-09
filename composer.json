@@ -33,7 +33,7 @@
         }
     ],
     "require": {
-        "php": "^8.5",
+        "php": "^8.4 || ^8.5",
         "celios/appointments": "^1.0",
         "celios/core": "^1.0",
         "celios/crm": "^1.0",

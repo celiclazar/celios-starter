@@ -8,6 +8,4 @@
  */
 @import "./celios.css";
 
-@config "../../tailwind.config.js";
-
 /* ---- celios:project-styles - project-specific styles below (kept on celios:update) ---- */

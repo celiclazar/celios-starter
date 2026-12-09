@@ -5,6 +5,7 @@
  */
 
 @import '../../vendor/celios/core/resources/css/frontend/celios-themes.css';
+@import '../../vendor/celios/core/resources/css/frontend/celios-tokens.css';
 
 @source '../../vendor/celios/*/resources/views/**/*.blade.php';
 @source '../../vendor/celios/*/Resources/views/**/*.blade.php';
